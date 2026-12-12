@@ -7,5 +7,6 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const LINE =
   "Tip: Adulting is just laundry, inbox, and rent respawning daily; save often, hydrate, and never trust a meeting that could have been an email.";
 
+// Gate checked locally with ./test.sh: 142 of 160 characters, 24 of 25 words.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
